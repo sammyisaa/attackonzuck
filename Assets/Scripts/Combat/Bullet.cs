@@ -8,20 +8,17 @@ public class Bullet : MonoBehaviour
     [SerializeField] private int damage = 1;
 
     private Rigidbody2D bulletRigidbody;
+    private Vector2 travelDirection;
 
     private void Awake()
-    {
-        CacheReferences();
-    }
-
-    private void CacheReferences()
     {
         bulletRigidbody = GetComponent<Rigidbody2D>();
     }
 
     public void Initialize(Vector2 direction)
     {
-        bulletRigidbody.linearVelocity = direction.normalized * speed;
+        travelDirection = direction.normalized;
+        bulletRigidbody.linearVelocity = travelDirection * speed;
         Destroy(gameObject, lifetime);
     }
 
@@ -36,6 +33,6 @@ public class Bullet : MonoBehaviour
         EnemyHealth enemyHealth = other.GetComponentInParent<EnemyHealth>();
 
         if (enemyHealth != null)
-            enemyHealth.TakeDamage(damage);
+            enemyHealth.TakeDamage(damage, travelDirection);
     }
 }

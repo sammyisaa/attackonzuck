@@ -1,0 +1,2561 @@
+fileFormatVersion: 2
+guid: 75209e0a5dce6024da098a3b6ee7eed8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7471449293094364506
+    second: ScreenBloodSplatter_0
+  - first:
+      213: 8880831521855738734
+    second: ScreenBloodSplatter_1
+  - first:
+      213: -7307361370560830931
+    second: ScreenBloodSplatter_2
+  - first:
+      213: -1670050677210372165
+    second: ScreenBloodSplatter_3
+  - first:
+      213: 2319414136585756339
+    second: ScreenBloodSplatter_4
+  - first:
+      213: -5590045087729026929
+    second: ScreenBloodSplatter_5
+  - first:
+      213: 6278106339496916806
+    second: ScreenBloodSplatter_6
+  - first:
+      213: 7832459027061224299
+    second: ScreenBloodSplatter_7
+  - first:
+      213: -5636369777382529030
+    second: ScreenBloodSplatter_8
+  - first:
+      213: 1454088527602354436
+    second: ScreenBloodSplatter_9
+  - first:
+      213: -6173784640601955924
+    second: ScreenBloodSplatter_10
+  - first:
+      213: 8047690196823237341
+    second: ScreenBloodSplatter_11
+  - first:
+      213: -7942501585273281600
+    second: ScreenBloodSplatter_12
+  - first:
+      213: -9112828943273513137
+    second: ScreenBloodSplatter_13
+  - first:
+      213: 4303631994789538366
+    second: ScreenBloodSplatter_14
+  - first:
+      213: 7111192566432776945
+    second: ScreenBloodSplatter_15
+  - first:
+      213: -4201226132626213942
+    second: ScreenBloodSplatter_16
+  - first:
+      213: 8964797938811524129
+    second: ScreenBloodSplatter_17
+  - first:
+      213: -3867912611247414158
+    second: ScreenBloodSplatter_18
+  - first:
+      213: -1359749830598158683
+    second: ScreenBloodSplatter_19
+  - first:
+      213: 5855021132036609057
+    second: ScreenBloodSplatter_20
+  - first:
+      213: -2653376622188150790
+    second: ScreenBloodSplatter_21
+  - first:
+      213: -1509472534213325384
+    second: ScreenBloodSplatter_22
+  - first:
+      213: 6147713915522026916
+    second: ScreenBloodSplatter_23
+  - first:
+      213: 807890954334728815
+    second: ScreenBloodSplatter_24
+  - first:
+      213: 136125181559912472
+    second: ScreenBloodSplatter_25
+  - first:
+      213: -5636539903032705433
+    second: ScreenBloodSplatter_26
+  - first:
+      213: -3733700238248110664
+    second: ScreenBloodSplatter_27
+  - first:
+      213: -5158079080375026430
+    second: ScreenBloodSplatter_28
+  - first:
+      213: 8836481726108131564
+    second: ScreenBloodSplatter_29
+  - first:
+      213: 7108376367988022566
+    second: ScreenBloodSplatter_30
+  - first:
+      213: -5006347715888754314
+    second: ScreenBloodSplatter_31
+  - first:
+      213: 3254072136595814897
+    second: ScreenBloodSplatter_32
+  - first:
+      213: 5887724445198774401
+    second: ScreenBloodSplatter_33
+  - first:
+      213: -4480657395712573447
+    second: ScreenBloodSplatter_34
+  - first:
+      213: 8842675345682356657
+    second: ScreenBloodSplatter_35
+  - first:
+      213: -5992607083510655750
+    second: ScreenBloodSplatter_36
+  - first:
+      213: 6592898088724262635
+    second: ScreenBloodSplatter_37
+  - first:
+      213: -4253610489431014957
+    second: ScreenBloodSplatter_38
+  - first:
+      213: -679976515787759738
+    second: ScreenBloodSplatter_39
+  - first:
+      213: -5338525110355266995
+    second: ScreenBloodSplatter_40
+  - first:
+      213: 5803997267585331737
+    second: ScreenBloodSplatter_41
+  - first:
+      213: -1830573584348353502
+    second: ScreenBloodSplatter_42
+  - first:
+      213: 2406658361700276628
+    second: ScreenBloodSplatter_43
+  - first:
+      213: -4399905987700848109
+    second: ScreenBloodSplatter_44
+  - first:
+      213: -6942368147115769443
+    second: ScreenBloodSplatter_45
+  - first:
+      213: 5961784712656688231
+    second: ScreenBloodSplatter_46
+  - first:
+      213: 4857817542562914394
+    second: ScreenBloodSplatter_47
+  - first:
+      213: 2425954472966175146
+    second: ScreenBloodSplatter_48
+  - first:
+      213: -238958659749387228
+    second: ScreenBloodSplatter_49
+  - first:
+      213: 7523785104198866221
+    second: ScreenBloodSplatter_50
+  - first:
+      213: -266171240939405665
+    second: ScreenBloodSplatter_51
+  - first:
+      213: 3728093045403815123
+    second: ScreenBloodSplatter_52
+  - first:
+      213: 7614748325142758074
+    second: ScreenBloodSplatter_53
+  - first:
+      213: 1254742980658502430
+    second: ScreenBloodSplatter_54
+  - first:
+      213: 7383939080060801197
+    second: ScreenBloodSplatter_55
+  - first:
+      213: -8192940919884228838
+    second: ScreenBloodSplatter_56
+  - first:
+      213: 6319232198504146344
+    second: ScreenBloodSplatter_57
+  - first:
+      213: 4675944278133786544
+    second: ScreenBloodSplatter_58
+  - first:
+      213: -1750292243382687880
+    second: ScreenBloodSplatter_59
+  - first:
+      213: 3661219819243289050
+    second: ScreenBloodSplatter_60
+  - first:
+      213: 6401960011387246394
+    second: ScreenBloodSplatter_61
+  - first:
+      213: -8984374161052626042
+    second: ScreenBloodSplatter_62
+  - first:
+      213: 4695020838335369743
+    second: ScreenBloodSplatter_63
+  - first:
+      213: -3172257128541309870
+    second: ScreenBloodSplatter_64
+  - first:
+      213: 5841848990801104044
+    second: ScreenBloodSplatter_65
+  - first:
+      213: -3334241849719289886
+    second: ScreenBloodSplatter_66
+  - first:
+      213: -8554694553474976375
+    second: ScreenBloodSplatter_67
+  - first:
+      213: -1782497616422532999
+    second: ScreenBloodSplatter_68
+  - first:
+      213: -6317301040115990274
+    second: ScreenBloodSplatter_69
+  - first:
+      213: 3212084348417687794
+    second: ScreenBloodSplatter_70
+  - first:
+      213: -4505874076438324640
+    second: ScreenBloodSplatter_71
+  - first:
+      213: -9075456865956579107
+    second: ScreenBloodSplatter_72
+  - first:
+      213: 8149451397935355875
+    second: ScreenBloodSplatter_73
+  - first:
+      213: 7111822768545231711
+    second: ScreenBloodSplatter_74
+  - first:
+      213: -5608030500827617034
+    second: ScreenBloodSplatter_75
+  - first:
+      213: -9162486833778873845
+    second: ScreenBloodSplatter_76
+  - first:
+      213: -976721712765291225
+    second: ScreenBloodSplatter_77
+  - first:
+      213: 1053343190926873828
+    second: ScreenBloodSplatter_78
+  - first:
+      213: -7256595150452974600
+    second: ScreenBloodSplatter_79
+  - first:
+      213: -8502366335700225529
+    second: ScreenBloodSplatter_80
+  - first:
+      213: -480229427203250881
+    second: ScreenBloodSplatter_81
+  - first:
+      213: 5537325225935830136
+    second: ScreenBloodSplatter_82
+  - first:
+      213: -8521687077175578493
+    second: ScreenBloodSplatter_83
+  - first:
+      213: 8011303427964963866
+    second: ScreenBloodSplatter_84
+  - first:
+      213: 6540059052943604101
+    second: ScreenBloodSplatter_85
+  - first:
+      213: -7627963496716910301
+    second: ScreenBloodSplatter_86
+  - first:
+      213: 8979925941115275698
+    second: ScreenBloodSplatter_87
+  - first:
+      213: -4370265899342031256
+    second: ScreenBloodSplatter_88
+  - first:
+      213: 7329065347707405523
+    second: ScreenBloodSplatter_89
+  - first:
+      213: 4571295719398365965
+    second: ScreenBloodSplatter_90
+  - first:
+      213: -2421772443784321642
+    second: ScreenBloodSplatter_91
+  - first:
+      213: 5664481908399355510
+    second: ScreenBloodSplatter_92
+  - first:
+      213: 397298198927326544
+    second: ScreenBloodSplatter_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_0
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 384
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa54cf0474105890800000000000000
+      internalID: -7471449293094364506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_1
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 376
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e639d4a673d0f3b70800000000000000
+      internalID: 8880831521855738734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_2
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 373
+        width: 11
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d226f4eac89079a90800000000000000
+      internalID: -7307361370560830931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_3
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 380
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7a9f3e1c9c2d8e0800000000000000
+      internalID: -1670050677210372165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_4
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 373
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be96325ed6303020800000000000000
+      internalID: 2319414136585756339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_5
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 382
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f887e7b2c9b2c62b0800000000000000
+      internalID: -5590045087729026929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_6
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 373
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64777d3f370502750800000000000000
+      internalID: 6278106339496916806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_7
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 370
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6339c9acfb72bc60800000000000000
+      internalID: 7832459027061224299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_8
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 346
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7ed5cdc8797c1b0800000000000000
+      internalID: -5636369777382529030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_9
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 337
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40985bfcfc5fd2410800000000000000
+      internalID: 1454088527602354436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_10
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 297
+        width: 414
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca16829549f425aa0800000000000000
+      internalID: -6173784640601955924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_11
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 301
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2ea0478932faf60800000000000000
+      internalID: 8047690196823237341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_12
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 329
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c32fcda3e096c190800000000000000
+      internalID: -7942501585273281600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_13
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 301
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fa841ab5ab88180800000000000000
+      internalID: -9112828943273513137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_14
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 298
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3aaf656f7299bb30800000000000000
+      internalID: 4303631994789538366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_15
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 302
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2cf9366f700b260800000000000000
+      internalID: 7111192566432776945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_16
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 272
+        width: 77
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3f9b7671f32b5c0800000000000000
+      internalID: -4201226132626213942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_17
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 245
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124d3025a3c596c70800000000000000
+      internalID: 8964797938811524129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_18
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 296
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274285029f9625ac0800000000000000
+      internalID: -3867912611247414158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_19
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 279
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a69ccbbbb2312de0800000000000000
+      internalID: -1359749830598158683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_20
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 288
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1249277c2b6314150800000000000000
+      internalID: 5855021132036609057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_21
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 288
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff362335005d2bd0800000000000000
+      internalID: -2653376622188150790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_22
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 288
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd81084ab64d0be0800000000000000
+      internalID: -1509472534213325384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_23
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 282
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad8a63fb31115550800000000000000
+      internalID: 6147713915522026916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_24
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 266
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f627f56ea84363b00800000000000000
+      internalID: 807890954334728815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_25
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 270
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8183dd3a12d93e100800000000000000
+      internalID: 136125181559912472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_26
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 268
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ebb6562dcf6c1b0800000000000000
+      internalID: -5636539903032705433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_27
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 278
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b51e615a6b3f2cc0800000000000000
+      internalID: -3733700238248110664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_28
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 272
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d7fd2b762da68b0800000000000000
+      internalID: -5158079080375026430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_29
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 255
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0e7ecef4d71aa70800000000000000
+      internalID: 8836481726108131564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_30
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 258
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d15b715a606a260800000000000000
+      internalID: 7108376367988022566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_31
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 250
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671dc54f641e58ab0800000000000000
+      internalID: -5006347715888754314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_32
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 259
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f93a4f0e59c82d20800000000000000
+      internalID: 3254072136595814897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_33
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 261
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180f47b303665b150800000000000000
+      internalID: 5887724445198774401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_34
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 244
+        width: 47
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff335096d181d1c0800000000000000
+      internalID: -4480657395712573447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_35
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 264
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9508b506e77ba70800000000000000
+      internalID: 8842675345682356657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_36
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 245
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af49bd49b9bf5dca0800000000000000
+      internalID: -5992607083510655750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_37
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 239
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beee2ca81edae7b50800000000000000
+      internalID: 6592898088724262635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_38
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 245
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1c694ebc328f4c0800000000000000
+      internalID: -4253610489431014957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_39
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 241
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fdcd826fc3096f0800000000000000
+      internalID: -679976515787759738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_40
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 229
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4275c462bfb9e5b0800000000000000
+      internalID: -5338525110355266995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_41
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 224
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912f2c393c0fb8050800000000000000
+      internalID: 5803997267585331737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_42
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 224
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ce3b9160f7896e0800000000000000
+      internalID: -1830573584348353502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_43
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 220
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4995ed8670b266120800000000000000
+      internalID: 2406658361700276628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_44
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 232
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a0afdd0d460f2c0800000000000000
+      internalID: -4399905987700848109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_45
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 204
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d918d23d3f0c7af90800000000000000
+      internalID: -6942368147115769443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_46
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 211
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7649149fb938cb250800000000000000
+      internalID: 5961784712656688231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_47
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 211
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50af10315f6a6340800000000000000
+      internalID: 4857817542562914394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_48
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 201
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa93b6a6db8baa120800000000000000
+      internalID: 2425954472966175146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_49
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 216
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42462a17d5c0facf0800000000000000
+      internalID: -238958659749387228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_50
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 209
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25162680bad96860800000000000000
+      internalID: 7523785104198866221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_51
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 210
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eb166aaae5e4cf0800000000000000
+      internalID: -266171240939405665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_52
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 217
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc06ec5fd8dcb330800000000000000
+      internalID: 3728093045403815123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_53
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 213
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2822ec1450da960800000000000000
+      internalID: 7614748325142758074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_54
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 206
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b909ec71eb96110800000000000000
+      internalID: 1254742980658502430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_55
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 200
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da01626b875097660800000000000000
+      internalID: 7383939080060801197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_56
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 194
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17d98434a3dc4e80800000000000000
+      internalID: -8192940919884228838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_57
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 198
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5ec0d243c62b750800000000000000
+      internalID: 6319232198504146344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_58
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 182
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b74fa7fb8a44e040800000000000000
+      internalID: 4675944278133786544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_59
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 138
+        width: 61
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877ad046a76b5b7e0800000000000000
+      internalID: -1750292243382687880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_60
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 39
+        width: 434
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9bd9217044fc230800000000000000
+      internalID: 3661219819243289050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_61
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 192
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a371ef816b458d850800000000000000
+      internalID: 6401960011387246394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_62
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 175
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68392414d47115380800000000000000
+      internalID: -8984374161052626042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_63
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 166
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f025902c390182140800000000000000
+      internalID: 4695020838335369743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_64
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 170
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254381de2f0e9f3d0800000000000000
+      internalID: -3172257128541309870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_65
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 127
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac8c28a4ba621150800000000000000
+      internalID: 5841848990801104044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_66
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 131
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e78d3804b46ab1d0800000000000000
+      internalID: -3334241849719289886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_67
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 125
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985b72ad0ae974980800000000000000
+      internalID: -8554694553474976375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_68
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 129
+        width: 59
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9788728acdb4347e0800000000000000
+      internalID: -1782497616422532999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_69
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 119
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef04eacac207458a0800000000000000
+      internalID: -6317301040115990274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_70
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 130
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0470052bd939c20800000000000000
+      internalID: 3212084348417687794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_71
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 107
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a904f866be771c0800000000000000
+      internalID: -4505874076438324640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_72
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 86
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8374270108d0280800000000000000
+      internalID: -9075456865956579107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_73
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 95
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e75f386edaa81170800000000000000
+      internalID: 8149451397935355875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_74
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 77
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f537ca0c02542b260800000000000000
+      internalID: 7111822768545231711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_75
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 76
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f82d9cd8f54c22b0800000000000000
+      internalID: -5608030500827617034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_76
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 84
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aaa6505ce48d080800000000000000
+      internalID: -9162486833778873845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_77
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 68
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725b632f6ccf172f0800000000000000
+      internalID: -976721712765291225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_78
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 62
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4d5c12d0a3e9e00800000000000000
+      internalID: 1053343190926873828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_79
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 61
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb9d6268256b4b90800000000000000
+      internalID: -7256595150452974600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_80
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 72
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702395a7dd6810a80800000000000000
+      internalID: -8502366335700225529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_81
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 70
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f356cdc51e1e559f0800000000000000
+      internalID: -480229427203250881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_82
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 0
+        width: 93
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cf6b974f788dc40800000000000000
+      internalID: 5537325225935830136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_83
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 56
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380b9edc0c2ecb980800000000000000
+      internalID: -8521687077175578493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_84
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 51
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c88b3a50edd2f60800000000000000
+      internalID: 8011303427964963866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_85
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 47
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589f7c4de05f2ca50800000000000000
+      internalID: 6540059052943604101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_86
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 41
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321ca8a4d97042690800000000000000
+      internalID: -7627963496716910301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_87
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 16
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9cd75d01b1f9c70800000000000000
+      internalID: 8979925941115275698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_88
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 12
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86617b7b152b953c0800000000000000
+      internalID: -4370265899342031256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_89
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 2
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d489b94a1216b560800000000000000
+      internalID: 7329065347707405523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_90
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 5
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bd00eac31807f30800000000000000
+      internalID: 4571295719398365965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_91
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695e7612bc2246ed0800000000000000
+      internalID: -2421772443784321642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_92
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 2
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67635c2b8484c9e40800000000000000
+      internalID: 5664481908399355510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScreenBloodSplatter_93
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d37f06b9c738500800000000000000
+      internalID: 397298198927326544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ScreenBloodSplatter_0: -7471449293094364506
+      ScreenBloodSplatter_1: 8880831521855738734
+      ScreenBloodSplatter_10: -6173784640601955924
+      ScreenBloodSplatter_11: 8047690196823237341
+      ScreenBloodSplatter_12: -7942501585273281600
+      ScreenBloodSplatter_13: -9112828943273513137
+      ScreenBloodSplatter_14: 4303631994789538366
+      ScreenBloodSplatter_15: 7111192566432776945
+      ScreenBloodSplatter_16: -4201226132626213942
+      ScreenBloodSplatter_17: 8964797938811524129
+      ScreenBloodSplatter_18: -3867912611247414158
+      ScreenBloodSplatter_19: -1359749830598158683
+      ScreenBloodSplatter_2: -7307361370560830931
+      ScreenBloodSplatter_20: 5855021132036609057
+      ScreenBloodSplatter_21: -2653376622188150790
+      ScreenBloodSplatter_22: -1509472534213325384
+      ScreenBloodSplatter_23: 6147713915522026916
+      ScreenBloodSplatter_24: 807890954334728815
+      ScreenBloodSplatter_25: 136125181559912472
+      ScreenBloodSplatter_26: -5636539903032705433
+      ScreenBloodSplatter_27: -3733700238248110664
+      ScreenBloodSplatter_28: -5158079080375026430
+      ScreenBloodSplatter_29: 8836481726108131564
+      ScreenBloodSplatter_3: -1670050677210372165
+      ScreenBloodSplatter_30: 7108376367988022566
+      ScreenBloodSplatter_31: -5006347715888754314
+      ScreenBloodSplatter_32: 3254072136595814897
+      ScreenBloodSplatter_33: 5887724445198774401
+      ScreenBloodSplatter_34: -4480657395712573447
+      ScreenBloodSplatter_35: 8842675345682356657
+      ScreenBloodSplatter_36: -5992607083510655750
+      ScreenBloodSplatter_37: 6592898088724262635
+      ScreenBloodSplatter_38: -4253610489431014957
+      ScreenBloodSplatter_39: -679976515787759738
+      ScreenBloodSplatter_4: 2319414136585756339
+      ScreenBloodSplatter_40: -5338525110355266995
+      ScreenBloodSplatter_41: 5803997267585331737
+      ScreenBloodSplatter_42: -1830573584348353502
+      ScreenBloodSplatter_43: 2406658361700276628
+      ScreenBloodSplatter_44: -4399905987700848109
+      ScreenBloodSplatter_45: -6942368147115769443
+      ScreenBloodSplatter_46: 5961784712656688231
+      ScreenBloodSplatter_47: 4857817542562914394
+      ScreenBloodSplatter_48: 2425954472966175146
+      ScreenBloodSplatter_49: -238958659749387228
+      ScreenBloodSplatter_5: -5590045087729026929
+      ScreenBloodSplatter_50: 7523785104198866221
+      ScreenBloodSplatter_51: -266171240939405665
+      ScreenBloodSplatter_52: 3728093045403815123
+      ScreenBloodSplatter_53: 7614748325142758074
+      ScreenBloodSplatter_54: 1254742980658502430
+      ScreenBloodSplatter_55: 7383939080060801197
+      ScreenBloodSplatter_56: -8192940919884228838
+      ScreenBloodSplatter_57: 6319232198504146344
+      ScreenBloodSplatter_58: 4675944278133786544
+      ScreenBloodSplatter_59: -1750292243382687880
+      ScreenBloodSplatter_6: 6278106339496916806
+      ScreenBloodSplatter_60: 3661219819243289050
+      ScreenBloodSplatter_61: 6401960011387246394
+      ScreenBloodSplatter_62: -8984374161052626042
+      ScreenBloodSplatter_63: 4695020838335369743
+      ScreenBloodSplatter_64: -3172257128541309870
+      ScreenBloodSplatter_65: 5841848990801104044
+      ScreenBloodSplatter_66: -3334241849719289886
+      ScreenBloodSplatter_67: -8554694553474976375
+      ScreenBloodSplatter_68: -1782497616422532999
+      ScreenBloodSplatter_69: -6317301040115990274
+      ScreenBloodSplatter_7: 7832459027061224299
+      ScreenBloodSplatter_70: 3212084348417687794
+      ScreenBloodSplatter_71: -4505874076438324640
+      ScreenBloodSplatter_72: -9075456865956579107
+      ScreenBloodSplatter_73: 8149451397935355875
+      ScreenBloodSplatter_74: 7111822768545231711
+      ScreenBloodSplatter_75: -5608030500827617034
+      ScreenBloodSplatter_76: -9162486833778873845
+      ScreenBloodSplatter_77: -976721712765291225
+      ScreenBloodSplatter_78: 1053343190926873828
+      ScreenBloodSplatter_79: -7256595150452974600
+      ScreenBloodSplatter_8: -5636369777382529030
+      ScreenBloodSplatter_80: -8502366335700225529
+      ScreenBloodSplatter_81: -480229427203250881
+      ScreenBloodSplatter_82: 5537325225935830136
+      ScreenBloodSplatter_83: -8521687077175578493
+      ScreenBloodSplatter_84: 8011303427964963866
+      ScreenBloodSplatter_85: 6540059052943604101
+      ScreenBloodSplatter_86: -7627963496716910301
+      ScreenBloodSplatter_87: 8979925941115275698
+      ScreenBloodSplatter_88: -4370265899342031256
+      ScreenBloodSplatter_89: 7329065347707405523
+      ScreenBloodSplatter_9: 1454088527602354436
+      ScreenBloodSplatter_90: 4571295719398365965
+      ScreenBloodSplatter_91: -2421772443784321642
+      ScreenBloodSplatter_92: 5664481908399355510
+      ScreenBloodSplatter_93: 397298198927326544
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

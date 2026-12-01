@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 789385669b49e884095bc9097139568d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1714983878748302107
+    second: BloodSplatter7_0
+  - first:
+      213: 3616774897164302446
+    second: BloodSplatter7_1
+  - first:
+      213: -3582134229402305765
+    second: BloodSplatter7_2
+  - first:
+      213: -8629349957774196465
+    second: BloodSplatter7_3
+  - first:
+      213: -5246806781302227743
+    second: BloodSplatter7_4
+  - first:
+      213: -7029703188056129118
+    second: BloodSplatter7_5
+  - first:
+      213: -5336981011236099714
+    second: BloodSplatter7_6
+  - first:
+      213: -663241159118168723
+    second: BloodSplatter7_7
+  - first:
+      213: -3350238325687517457
+    second: BloodSplatter7_8
+  - first:
+      213: -4590354441331905974
+    second: BloodSplatter7_9
+  - first:
+      213: 302017646577048384
+    second: BloodSplatter7_10
+  - first:
+      213: -4099178815031672855
+    second: BloodSplatter7_11
+  - first:
+      213: -6260581592600397807
+    second: BloodSplatter7_12
+  - first:
+      213: -6441436409122206439
+    second: BloodSplatter7_13
+  - first:
+      213: 2955261644439607123
+    second: BloodSplatter7_14
+  - first:
+      213: 3340551774821521133
+    second: BloodSplatter7_15
+  - first:
+      213: -4978632618393606951
+    second: BloodSplatter7_16
+  - first:
+      213: 8405430321372700647
+    second: BloodSplatter7_17
+  - first:
+      213: -5602130035504463444
+    second: BloodSplatter7_18
+  - first:
+      213: 1967873924639714628
+    second: BloodSplatter7_19
+  - first:
+      213: 6882392041664308987
+    second: BloodSplatter7_20
+  - first:
+      213: -7962353797897792000
+    second: BloodSplatter7_21
+  - first:
+      213: 8875443810200818726
+    second: BloodSplatter7_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BloodSplatter7_0
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 395
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b605850c8dcc710800000000000000
+      internalID: 1714983878748302107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 328
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6837024b9d513230800000000000000
+      internalID: 3616774897164302446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 362
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b35b6b5e3b94ec0800000000000000
+      internalID: -3582134229402305765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_3
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 329
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0146540fe36e3880800000000000000
+      internalID: -8629349957774196465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_4
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 361
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ecbe5bf7099f27b0800000000000000
+      internalID: -5246806781302227743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_5
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 146
+        width: 131
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1cb77023a717e90800000000000000
+      internalID: -7029703188056129118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_6
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 318
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79644cfb0c3fe5b0800000000000000
+      internalID: -5336981011236099714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_7
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 300
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dd7560ea1bbc6f0800000000000000
+      internalID: -663241159118168723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_8
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 243
+        width: 72
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feefe7c3eff8181d0800000000000000
+      internalID: -3350238325687517457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_9
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 273
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a6643d4f8cb40c0800000000000000
+      internalID: -4590354441331905974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_10
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 240
+        width: 62
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bdf1c037bf03400800000000000000
+      internalID: 302017646577048384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_11
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 255
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9effa3b069acc17c0800000000000000
+      internalID: -4099178815031672855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_12
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 236
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11834b52632fd19a0800000000000000
+      internalID: -6260581592600397807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_13
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 229
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91dc00fc6bb6b96a0800000000000000
+      internalID: -6441436409122206439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_14
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 173
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357d827dec2330920800000000000000
+      internalID: 2955261644439607123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_15
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 202
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de69904e3260c5e20800000000000000
+      internalID: 3340551774821521133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_16
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 187
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4e971f20858eab0800000000000000
+      internalID: -4978632618393606951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_17
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 182
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef97b9e75616a470800000000000000
+      internalID: 8405430321372700647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_18
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 124
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1c5300a6c3142b0800000000000000
+      internalID: -5602130035504463444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_19
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 143
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d67e088ea4f4b10800000000000000
+      internalID: 1967873924639714628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_20
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 130
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf66060f81b238f50800000000000000
+      internalID: 6882392041664308987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_21
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 139
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006d15c3869008190800000000000000
+      internalID: -7962353797897792000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSplatter7_22
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62495fa0f19eb2b70800000000000000
+      internalID: 8875443810200818726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BloodSplatter7_0: 1714983878748302107
+      BloodSplatter7_1: 3616774897164302446
+      BloodSplatter7_10: 302017646577048384
+      BloodSplatter7_11: -4099178815031672855
+      BloodSplatter7_12: -6260581592600397807
+      BloodSplatter7_13: -6441436409122206439
+      BloodSplatter7_14: 2955261644439607123
+      BloodSplatter7_15: 3340551774821521133
+      BloodSplatter7_16: -4978632618393606951
+      BloodSplatter7_17: 8405430321372700647
+      BloodSplatter7_18: -5602130035504463444
+      BloodSplatter7_19: 1967873924639714628
+      BloodSplatter7_2: -3582134229402305765
+      BloodSplatter7_20: 6882392041664308987
+      BloodSplatter7_21: -7962353797897792000
+      BloodSplatter7_22: 8875443810200818726
+      BloodSplatter7_3: -8629349957774196465
+      BloodSplatter7_4: -5246806781302227743
+      BloodSplatter7_5: -7029703188056129118
+      BloodSplatter7_6: -5336981011236099714
+      BloodSplatter7_7: -663241159118168723
+      BloodSplatter7_8: -3350238325687517457
+      BloodSplatter7_9: -4590354441331905974
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

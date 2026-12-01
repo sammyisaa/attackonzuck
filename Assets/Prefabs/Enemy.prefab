@@ -166,6 +166,7 @@ GameObject:
   - component: {fileID: 2810120691013833737}
   - component: {fileID: 5492700542928764227}
   - component: {fileID: 1447680765662905835}
+  - component: {fileID: 1263483087972484713}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -337,6 +338,8 @@ MonoBehaviour:
   patrolPointA: {fileID: 0}
   patrolPointB: {fileID: 0}
   moveSpeed: 2
+  knockbackSpeed: 5
+  knockbackDuration: 0.15
 --- !u!114 &5492700542928764227
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -350,8 +353,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   maxHealth: 3
-  ammoDropChance: 0.5
+  ammoDropChance: 0.8
   ammoPickupPrefab: {fileID: 2728691087267315792, guid: 52cd3e421b1067740b6e217dcd3598a9, type: 3}
+  deathEffectPrefab: {fileID: 6437158431339703108, guid: 99c04d9dadb8061429beae86ad681ef9, type: 3}
 --- !u!114 &1447680765662905835
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -365,6 +369,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDamage
   damage: 1
+--- !u!114 &1263483087972484713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6511111506287757201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef5f1ae547c56c14aa37dfed6874f53a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyAfterAnimation
 --- !u!1 &8812046383442473040
 GameObject:
   m_ObjectHideFlags: 0
